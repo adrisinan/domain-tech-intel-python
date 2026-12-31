@@ -1,0 +1,92 @@
+[
+  {
+    "domain": "stripe.com",
+    "registrableDomain": "stripe.com",
+    "homepageUrl": "https://stripe.com/",
+    "finalUrl": "https://stripe.com/",
+    "httpStatus": 200,
+    "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+    "blockedByAntiBot": false,
+    "detectedTech": [
+      {
+        "name": "Cloudflare",
+        "category": "CDN/Infra"
+      },
+      {
+        "name": "Stripe",
+        "category": "Payments"
+      }
+    ],
+    "emails": [],
+    "socialLinks": {
+      "x": "https://x.com/stripe",
+      "github": "https://github.com/stripe"
+    },
+    "dns": {
+      "emailProvider": "Google Workspace",
+      "mxHosts": [
+        "aspmx.l.google.com"
+      ],
+      "hasSpf": true,
+      "hasDmarc": true,
+      "dmarcPolicy": "reject"
+    },
+    "rdap": {
+      "registrar": "SafeNames Ltd",
+      "domainAgeYears": 31.2
+    },
+    "aiReadiness": {
+      "hasRobotsTxt": true,
+      "hasLlmsTxt": true,
+      "llmsTxtTitle": "Stripe Documentation",
+      "hasSecurityTxt": true
+    },
+    "warnings": [],
+    "checkedAt": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "domain": "linear.app",
+    "registrableDomain": "linear.app",
+    "homepageUrl": "https://linear.app/",
+    "finalUrl": "https://linear.app/",
+    "httpStatus": 200,
+    "title": "Linear – Plan and build products",
+    "blockedByAntiBot": false,
+    "detectedTech": [
+      {
+        "name": "Next.js",
+        "category": "CMS/Framework"
+      },
+      {
+        "name": "Cloudflare",
+        "category": "CDN/Infra"
+      }
+    ],
+    "emails": [],
+    "socialLinks": {
+      "x": "https://x.com/linear",
+      "github": "https://github.com/linear"
+    },
+    "dns": {
+      "emailProvider": "Google Workspace",
+      "mxHosts": [
+        "aspmx.l.google.com"
+      ],
+      "hasSpf": true,
+      "hasDmarc": true,
+      "dmarcPolicy": "reject"
+    },
+    "rdap": {
+      "registrar": "MarkMonitor Inc.",
+      "domainAgeYears": 7.5
+    },
+    "aiReadiness": {
+      "hasRobotsTxt": true,
+      "hasLlmsTxt": false,
+      "llmsTxtTitle": null,
+      "hasSecurityTxt": false
+    },
+    "warnings": [],
+    "checkedAt": "2026-12-04T12:00:01.000Z"
+  }
+]
