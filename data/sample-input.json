@@ -1,0 +1,12 @@
+{
+  "domains": [
+    "stripe.com",
+    "linear.app"
+  ],
+  "includeRdap": true,
+  "includeDns": true,
+  "includeAiReadiness": true,
+  "maxItems": 2,
+  "concurrency": 2,
+  "requestDelayMs": 150
+}
